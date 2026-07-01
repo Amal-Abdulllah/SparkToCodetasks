@@ -1,4 +1,5 @@
-﻿using System.Globalization;
+﻿using System.ComponentModel.Design;
+using System.Globalization;
 
 namespace Tasks1._7._26
 {
@@ -135,8 +136,36 @@ namespace Tasks1._7._26
             }
 
 
+            // movie ticket pricing (task seven)
 
+            Console.Write("enter your age");
+            int age = Convert.ToInt32(Console.ReadLine());
+
+            if (age >= 0 && age <= 12)
+            {
+                Console.WriteLine("category: child");
+                Console.WriteLine("ticket price :2.00 OMR");
+
+            }
+
+            else if (age >= 13 && age <= 59) ;
+            {
+                Console.WriteLine(" category: adult");
+                Console.WriteLine("ticket price: 5.00 OMR");
+
+            }
+
+            else if (age >= 60) ;
+            {
+                Console.WriteLine("category: senior");
+                Console.WriteLine("ticket price: 3.00 OMR");
+            }
+            else
+            {
+                Console.WriteLine("invalid age");
+            }
+
+           
     }
-}
-}
+}}
 
