@@ -125,7 +125,7 @@ namespace Tasks1._7._26
             }
             else if (Celsius >= 10 && Celsius <= 30)
             {
-                Console.WriteLine("weather classification: mild);
+                Console.WriteLine("weather classification: mild");
 
             }
 
