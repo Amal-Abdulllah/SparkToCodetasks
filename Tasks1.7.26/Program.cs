@@ -1,5 +1,6 @@
 ﻿using System.ComponentModel.Design;
 using System.Globalization;
+using System.Runtime.CompilerServices;
 
 namespace Tasks1._7._26
 {
@@ -232,7 +233,67 @@ namespace Tasks1._7._26
             }
 
 
+            // mini calculator (task ten) 
+            Console.Write("enter the first number: ");
+            double num1 = Convert.ToDouble(Console.ReadLine());
 
+
+            Console.Write("enter the second number: ");
+            double num2 = Convert.ToDouble(Console.ReadLine());
+
+            Console.Write('enter an operator (+, -, *, /): ");');
+            char op = Convert.ToChar(Console.ReadLine());
+
+            double result;
+
+            switch (op) {
+
+
+                case '+':
+                    result = num1 + num2;
+                    Console.WriteLine("result: " + result);
+                    break;
+
+                case '-':
+                    result = num1 - num2;
+                    Console.WriteLine("result: " + result);
+                    break ;
+
+                case '*':
+                    result = num1 * num2;
+                    Console.WriteLine("result: " + result);
+                    break;
+
+                case '/':
+                    If(num2 != 0)
+                    {
+                        result = num1 / num2;
+                        Console.WriteLine("result: " + result);
+                    }
+                    else
+                    {
+                        Console.WriteLine("error: division by zero");
+                    }
+                    break;
+
+                case '%':
+                    if (num2 != 0)
+                    {
+                        result = num1 % num2;
+                        Console.WriteLine("result: " + result);
+                    }
+                    else
+                    {
+                        Console.WriteLine("error: cant be divided  by zero");
+                    }
+                    break;
+
+                default:
+                    Console.WriteLine("invalid operator");
+                    break;
+
+
+            }
 
 
 
