@@ -17,7 +17,7 @@ namespace Tasks1._7._26
             Console.WriteLine("Age: " + age);
             Console.WriteLine("Height: " + height + " m");
             Console.WriteLine("Is Student: " + isStudent);
-            */
+            */ 
 
 
             //rectangle calculation(task two)
@@ -58,7 +58,7 @@ namespace Tasks1._7._26
 
 
             // voting eligibility (task four)
-
+            /*
             Console.Write("enter your age");
             int age = Convert.ToInt32(Console.ReadLine());
 
@@ -75,8 +75,45 @@ namespace Tasks1._7._26
             {
                 Console.WriteLine("You are not eligible to vote.");
             }
+            */
 
 
-        }
+            //grade letter lookup (task five)
+
+            Console.Write("enter a grade letter (A, B, C, D ot F): ");
+            char grade = Convert.ToChar(Console.ReadLine()); 
+           
+            switch (grade)
+            {
+                case 'A':
+                    Console.WriteLine("Excellent");
+                    break;
+
+                case 'B':
+                    Console.WriteLine("very good");
+                    break;
+
+                case 'C':
+                    Console.WriteLine("good");
+                    break;
+
+                    case 'D':
+                    Console.WriteLine("pass");
+                    break;
+
+                case 'F':
+                    Console.WriteLine("fail");
+                    break;
+
+                default:
+                    Console.WriteLine("invalid grade");
+                    break;
+            }
+
+
+            
+          
     }
 }
+}
+
