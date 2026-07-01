@@ -21,6 +21,7 @@ namespace Tasks1._7._26
 
 
             //rectangle calculation(task two)
+            /*
             Console.Write("enter length: ");
 double length =  Convert .ToDouble(Console.ReadLine());
 
@@ -32,7 +33,22 @@ double perimeter = 2 * (length + width);
 
 Console.WriteLine("Area: " + area);
 Console.WriteLine("Perimeter: " + perimeter);
+            */
 
-}
-}
+
+            // even or odd checker (task three)
+
+            Console.Write("enter a whole number: ");
+            int number = Convert.ToInt32(Console.ReadLine());
+
+            if (number % 2 == 0)
+            {
+                Console.WriteLine(number + " the number is even.");
+
+            }
+            else
+            {
+                Console.WriteLine(number + " the number is  odd .");
+            }
+    }
 }
