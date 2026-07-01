@@ -21,22 +21,24 @@ namespace Tasks1._7._26
 
 
             //rectangle calculation(task two)
+
             /*
             Console.Write("enter length: ");
-double length =  Convert .ToDouble(Console.ReadLine());
+            double length =  Convert .ToDouble(Console.ReadLine());
 
-Console.WriteLine("enter width: ");
-double width = Convert.ToDouble(Console.ReadLine());
-
-double area = length * width;
-double perimeter = 2 * (length + width);
-
-Console.WriteLine("Area: " + area);
-Console.WriteLine("Perimeter: " + perimeter);
+            Console.WriteLine("enter width: ");
+            double width = Convert.ToDouble(Console.ReadLine());
+            
+            double area = length * width;
+            double perimeter = 2 * (length + width);
+            
+            Console.WriteLine("Area: " + area);
+            Console.WriteLine("Perimeter: " + perimeter);
             */
 
 
             // even or odd checker (task three)
+            /*
 
             Console.Write("enter a whole number: ");
             int number = Convert.ToInt32(Console.ReadLine());
@@ -50,5 +52,31 @@ Console.WriteLine("Perimeter: " + perimeter);
             {
                 Console.WriteLine(number + " the number is  odd .");
             }
+            */
+
+
+
+
+            // voting eligibility (task four)
+
+            Console.Write("enter your age");
+            int age = Convert.ToInt32(Console.ReadLine());
+
+            Console.Write(" Do you have a valid ID card? (yes/no): ");
+            string answer = Console.ReadLine();
+
+            bool hasValidID = answer == ("yes");
+                if (age >= 18 && hasValidID)
+            {
+                Console.WriteLine("You are eligible to vote.");
+               
+            }
+            else
+            {
+                Console.WriteLine("You are not eligible to vote.");
+            }
+
+
+        }
     }
 }
