@@ -188,9 +188,52 @@ namespace Tasks1._7._26
             Console.WriteLine("Final bill amount: " + finalAmount + " OMR");
 
 
+            // day name finder (task nine) 
+            Console.WriteLine("enter a number from 1 to 7: ");
+            int dayNumber = Convert.ToInt32(Console.ReadLine());
+
+            switch (dayNumber) {
+
+                case 1:
+                    Console.WriteLine("sundat");
+                    break;
+
+                   case 2:
+                    Console.WriteLine("monday");
+                    break;
+
+                    case 3:
+                    Console.WriteLine("tuesday");
+                    break;
+
+                    case 4:
+                    Console.WriteLine("wednesday");
+                    break;
+
+                    case 5:
+                    Console.WriteLine("thursday");
+                    break;
+
+                case 6:
+                console.WriteLine("friday");
+                    break;
+
+                case 7:
+                    Console.WriteLine("saturday");
+                    break;
+
+                default:
+                    Console.WriteLine("invalid day number");
+                    break;
 
 
-            
+
+
+            }
+
+
+
+
 
 
 
