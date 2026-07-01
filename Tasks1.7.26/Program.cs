@@ -110,9 +110,32 @@ namespace Tasks1._7._26
                     break;
             }
 
+            // tempreature conversion (task six)
 
-            
-          
+            Console.Write("enter a temperature in Celsius: ");
+            double Celsius = Convert.ToDouble(Console.ReadLine());
+
+            double Fahrenheit = (Celsius * 9 / 5) + 32;
+
+            Console.WriteLine("Temperature in Fahrenheit: " + Fahrenheit);
+             
+            if (Celsius >10)
+            {
+                Console.WriteLine("weather classification: cold");
+            }
+            else if (Celsius >= 10 && Celsius <= 30)
+            {
+                Console.WriteLine("weather classification: mild);
+
+            }
+
+            else
+            {
+                Console.WriteLine("weather classification: hot");
+            }
+
+
+
     }
 }
 }
