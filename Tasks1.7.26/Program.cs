@@ -165,7 +165,36 @@ namespace Tasks1._7._26
                 Console.WriteLine("invalid age");
             }
 
-           
+
+            // restutrant bill calculator (task eight)
+             Console.Write("enter the total bill amount: ");
+            double bill = Convert.ToDouble(Console.ReadLine());
+
+            Console.Write("are you a loayal customer? (yes/no): ");
+            string answer = Console.ReadLine();
+
+            bool isLoyalCustomer = answer == "yes";
+            
+            double discount = 0;
+
+            if (bill > 20 && isLoyalCustomer)
+            {
+                discount = bill 0.15;
+            }
+             
+            double finalAmount = bill - discount;
+             Console.WriteLine("Original bill amount:"  + bill + " OMR");
+            Console.WriteLine("Discount amount: " + discount + " OMR");
+            Console.WriteLine("Final bill amount: " + finalAmount + " OMR");
+
+
+
+
+            
+
+
+
+        }
     }
 }}
 
