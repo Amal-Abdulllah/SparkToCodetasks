@@ -506,6 +506,66 @@ namespace Tasks1._7._26
             Console.WriteLine("Final Total: " + finalTotal + " OMR");
 
 
+            // university admission desion (task fifteen) 
+
+
+            Console.Write("Enter program type (S for Science, A for Arts): ");
+            char programType = Convert.ToChar(Console.ReadLine());
+
+            Console.Write("Enter GPA out of 4.0: ");
+            double gpa = Convert.ToDouble(Console.ReadLine());
+
+            Console.Write("Enter entrance exam score out of 100: ");
+            double examScore = Convert.ToDouble(Console.ReadLine());
+
+            Console.Write("Do you have an extracurricular achievement? (yes/no): ");
+            string answer = Console.ReadLine();
+
+            bool hasAchievement = answer == "yes";
+
+            switch (programType)
+            {
+                case 'S':
+                    Console.WriteLine("Program Type: Science");
+
+                    if (gpa >= 3.0 && examScore >= 75)
+                    {
+                        Console.WriteLine("Final Result: Admitted");
+                    }
+                    else if (hasAchievement)
+                    {
+                        Console.WriteLine("Final Result: Conditionally Admitted");
+                    }
+                    else
+                    {
+                        Console.WriteLine("Final Result: Not Admitted");
+                    }
+                    break;
+
+                case 'A':
+                    Console.WriteLine("Program Type: Arts");
+
+                    if (gpa >= 2.5 && examScore >= 60)
+                    {
+                        Console.WriteLine("Final Result: Admitted");
+                    }
+                    else if (hasAchievement)
+                    {
+                        Console.WriteLine("Final Result: Conditionally Admitted");
+                    }
+                    else
+                    {
+                        Console.WriteLine("Final Result: Not Admitted");
+                    }
+                    break;
+
+                default:
+                    Console.WriteLine("Invalid program type");
+                    break;
+            }
+
+
+
         }
     }
 
