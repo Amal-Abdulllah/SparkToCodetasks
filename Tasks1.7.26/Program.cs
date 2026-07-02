@@ -295,10 +295,50 @@ namespace Tasks1._7._26
 
             }
 
+            // loan eligitablity system (task eleven) 
+             
+            Console.Write("enter your age: "); 
+            int age = Convert.ToInt32(Console.ReadLine());
+
+            Console.Write("enter your monthly income: ");
+            double.monthlyIncome = Convert.ToDouble(Console.ReadLine());
+
+            Console.Write("do upi have an existing loan? (yes/no): ");
+             string answer = Console.ReadLine();
+
+            bool hasExistingLoan = answer == "yes";
+
+            if (age >= 21 && age <= 60 && monthly income>= 400 && !hasExistingLoan )
+            {
+                Console.WriteLine("you are eligiable for a loan");
+
+            }
+
+            else
+            {
+                Console.WriteLine("you are not eligiable for a loan");
+
+                if (age < 21 || age > 60)
+                {
+                    Console.WriteLine("Reason: Age is out of range.");
+                }
+
+                if (monthlyIncome < 400)
+                {
+                    Console.WriteLine("Reason: Monthly income is too low.");
+                }
+
+                if (hasExistingLoan)
+                {
+                    Console.WriteLine("Reason: Applicant has an existing loan.");
+                }
 
 
+
+
+            }
 
         }
-    }
 }}
+
 
