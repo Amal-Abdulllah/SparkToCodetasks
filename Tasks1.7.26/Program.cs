@@ -413,10 +413,49 @@ namespace Tasks1._7._26
 
 
             }
-        }
-        }
+
+
+            //triangle type checker (task thirteen)
+        
+
+            Console.Write("Enter first side: ");
+            double side1 = Convert.ToDouble(Console.ReadLine());
+
+            Console.Write("Enter second side: ");
+            double side2 = Convert.ToDouble(Console.ReadLine());
+
+            Console.Write("Enter third side: ");
+            double side3 = Convert.ToDouble(Console.ReadLine());
+
+            if (side1 + side2 > side3 && side1 + side3 > side2 && side2 + side3 > side1)
+            {
+                Console.WriteLine("The sides form a valid triangle.");
+
+                if (side1 == side2 && side2 == side3)
+                {
+                    Console.WriteLine("Triangle type: Equilateral");
+                }
+                else if (side1 == side2 || side1 == side3 || side2 == side3)
+                {
+                    Console.WriteLine("Triangle type: Isosceles");
+                }
+                else
+                {
+                    Console.WriteLine("Triangle type: Scalene");
+                }
+            }
+            else
+            {
+                Console.WriteLine("The sides do not form a valid triangle.");
+            }
 
         }
+    }
+
+    // online shopping discount calculator (task fourteen)
+
+
+}
     }
 }
 
