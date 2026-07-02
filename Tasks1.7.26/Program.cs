@@ -449,14 +449,72 @@ namespace Tasks1._7._26
                 Console.WriteLine("The sides do not form a valid triangle.");
             }
 
+            //online store checkout(task fourteen)
+
+            Console.Write("Enter product code (1 = Headphones, 2 = Keyboard, 3 = Mouse): ");
+            int productCode = Convert.ToInt32(Console.ReadLine());
+
+            Console.Write("Enter quantity: ");
+            int quantity = Convert.ToInt32(Console.ReadLine());
+
+            Console.Write("Do you have a discount coupon? (yes/no): ");
+            string answer = Console.ReadLine();
+
+            bool hasCoupon = answer == "yes";
+
+            string productName = "";
+            double unitPrice = 0;
+
+            switch (productCode)
+            {
+                case 1:
+                    productName = "Headphones";
+                    unitPrice = 8.500;
+                    break;
+
+                case 2:
+                    productName = "Keyboard";
+                    unitPrice = 12.000;
+                    break;
+
+                case 3:
+                    productName = "Mouse";
+                    unitPrice = 5.000;
+                    break;
+
+                default:
+                    Console.WriteLine("Invalid product code");
+                    return;
+            }
+
+            double subtotal = unitPrice * quantity;
+            double discount = 0;
+
+            if (hasCoupon && subtotal > 20)
+            {
+                discount = subtotal * 0.10;
+            }
+
+            double amountAfterDiscount = subtotal - discount;
+            double tax = amountAfterDiscount * 0.05;
+            double finalTotal = amountAfterDiscount + tax;
+
+            Console.WriteLine("Product: " + productName);
+            Console.WriteLine("Subtotal: " + subtotal + " OMR");
+            Console.WriteLine("Discount Amount: " + discount + " OMR");
+            Console.WriteLine("Tax Amount: " + tax + " OMR");
+            Console.WriteLine("Final Total: " + finalTotal + " OMR");
+
+
         }
     }
 
-    // online shopping discount calculator (task fourteen)
+   
+
 
 
 }
-    }
-}
+    
+
 
 
