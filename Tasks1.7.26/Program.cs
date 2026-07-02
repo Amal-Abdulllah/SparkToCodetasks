@@ -1,6 +1,7 @@
 ﻿using System.ComponentModel.Design;
 using System.Globalization;
 using System.Runtime.CompilerServices;
+using System.Windows.Markup;
 
 namespace Tasks1._7._26
 {
@@ -338,7 +339,85 @@ namespace Tasks1._7._26
 
             }
 
+
+            // shipping cost calculator (task twelve)
+            Console.Write("enter the weight of the package in kg: ");
+            double wheight = Convert.ToDouble(Console.ReadLine());
+
+            double baseCost = 0;
+            double extraCost = 0;
+            double totalShippingCost = 0;
+
+
+            switch(regioncode)
+            {
+                case 'A':
+                    baseCost = 1.000;
+
+                    if (weight > 10)
+                    {
+                        extraCost = 5.000;
+
+                    }
+
+                    else if (weight > 5)
+                    {
+                        extraCost = 2.000;
+                    }
+
+
+                    else
+                    {
+                        extraCost = 0;
+                    }
+
+                    totalShippingCost = baseCost + extraCost;
+
+                    Console.WriteLine(" Base Cost:" + baseCost + " OMR");
+                    Console.WriteLine("Extra Cost: " + extraCost + " OMR");
+                    Console.WriteLine("Total Shipping Cost: " + totalShippingCost + " OMR");
+                    break;
+
+
+                case "b":
+                    baseCost = 3.000;
+                     
+                    if (weight > 10)
+                    {
+                        extraCost = 5.000;
+
+                    }
+
+                    else if (weight > 5) 
+                    {
+                        extraCost=2.000;
+
+                    }
+                    else
+                    {
+                        extraCharge = 0;
+                    }
+
+                    totalShippingCost += baseCost + extraCost;
+                    Console.WriteLine("Base Cost: " + baseCost + " OMR");
+                    Console.WriteLine("Extra Cost: " + extraCost + " OMR");
+                    Console.WriteLine("Total Shipping Cost: " + totalShippingCost + " OMR");
+                    break;
+
+                default:
+                    Console.WriteLine("invalid region code");
+                    break; 
+
+
+
+
+
+            }
         }
-}}
+        }
+
+        }
+    }
+}
 
 
